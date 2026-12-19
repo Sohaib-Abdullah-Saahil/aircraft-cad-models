@@ -24,6 +24,13 @@ Wing for a 15 kg survey UAV with a 2.4 m span, from airfoil choice to structure.
 - 24-part assembly with split housing, shafts, keys and bearings, no clashes
 - Four drawings with tolerances and GD&T, plus a bill of materials
 
+## Download the models
+STEP files, which open in SolidWorks, CATIA and most other CAD programs. On the file page, select the download button.
+- [Main landing gear](step-files/lg20t.stp) (429 KB)
+- [Nose landing gear](step-files/ng20t.stp) (504 KB)
+- [Survey UAV wing](step-files/cs1_wing_4412.stp) (1.6 MB)
+- [Helical gearbox](step-files/cs3_gearbox.stp) (9.4 MB)
+
 ---
 
 **Tools:** CATIA V5, SolidWorks, Ansys Fluent
